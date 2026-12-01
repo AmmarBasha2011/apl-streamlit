@@ -1,0 +1,20 @@
+{
+  "name": "streamlit",
+  "package": "streamlit",
+  "version": "1.0.0",
+  "title": "مكتبة streamlit — تطبيقات البيانات للغة APL",
+  "description": "تطبيقات البيانات. كلمات عربية للغة APL تلف حزمة streamlit.",
+  "entry": "streamlit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "streamlit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "streamlit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-streamlit"
+}
