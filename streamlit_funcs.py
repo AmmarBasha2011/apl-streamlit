@@ -2181,8 +2181,6 @@ STREAMLIT_CONSTS = {
     "ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_BG_COLOR": "streamlit.elements.lib.streamlit_plotly_theme.BG_COLOR",
     "ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_BG_MIX": "streamlit.elements.lib.streamlit_plotly_theme.BG_MIX",
     "ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_FADED_TEXT_05": "streamlit.elements.lib.streamlit_plotly_theme.FADED_TEXT_05",
-    "ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_GRAY_70": "streamlit.elements.lib.streamlit_plotly_theme.GRAY_70",
-    "ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_GRAY_90": "streamlit.elements.lib.streamlit_plotly_theme.GRAY_90",
     "ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_TOTAL": "streamlit.elements.lib.streamlit_plotly_theme.TOTAL",
     "ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_ديفيرجينج_0": "streamlit.elements.lib.streamlit_plotly_theme.DIVERGING_0",
     "ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_ديفيرجينج_1": "streamlit.elements.lib.streamlit_plotly_theme.DIVERGING_1",

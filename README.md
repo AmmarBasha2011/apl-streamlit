@@ -24,7 +24,7 @@ pip install streamlit
 
 ## الكلمات اللي بتضيفها
 
-**2294 عنصراً عربياً** (الدوال: 1800، الثوابت: 494).
+**2292 عنصراً عربياً** (الدوال: 1800، الثوابت: 492).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -2197,8 +2197,6 @@ pip install streamlit
 | `ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_BG_COLOR` | `streamlit.elements.lib.streamlit_plotly_theme.BG_COLOR` | ثابت |
 | `ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_BG_MIX` | `streamlit.elements.lib.streamlit_plotly_theme.BG_MIX` | ثابت |
 | `ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_FADED_TEXT_05` | `streamlit.elements.lib.streamlit_plotly_theme.FADED_TEXT_05` | ثابت |
-| `ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_GRAY_70` | `streamlit.elements.lib.streamlit_plotly_theme.GRAY_70` | ثابت |
-| `ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_GRAY_90` | `streamlit.elements.lib.streamlit_plotly_theme.GRAY_90` | ثابت |
 | `ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_TOTAL` | `streamlit.elements.lib.streamlit_plotly_theme.TOTAL` | ثابت |
 | `ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_ديفيرجينج_0` | `streamlit.elements.lib.streamlit_plotly_theme.DIVERGING_0` | ثابت |
 | `ستريم_ليت_يليمينتس_ليب_ستريمليت_بلوتلي_ثيم_ديفيرجينج_1` | `streamlit.elements.lib.streamlit_plotly_theme.DIVERGING_1` | ثابت |
