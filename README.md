@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة streamlit للغة APL
 
 تطبيقات البيانات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `streamlit`.
